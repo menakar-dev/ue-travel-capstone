@@ -12,12 +12,18 @@
 
 :root {
   /* colors */
-  --background-color: white;
-  --light-color: #f8f8f8;
-  --dark-color: #505050;
-  --text-color: #131313;
-  --link-color: #3b63fb;
-  --link-hover-color: #1d3ecf;
+  --color-primary: #073b22;
+  --color-secondary: #ff8a00;
+  --color-background: #fff;
+  --color-cream: #f4efe4;
+  --color-sage: #315b43;
+  --color-text: #333;
+  --background-color: var(--color-background);
+  --light-color: var(--color-cream);
+  --dark-color: var(--color-sage);
+  --text-color: var(--color-text);
+  --link-color: var(--color-primary);
+  --link-hover-color: var(--color-secondary);
 
   /* fonts */
   --body-font-family: roboto, roboto-fallback, sans-serif;
@@ -178,14 +184,15 @@ button.button {
   justify-content: center;
   max-width: 100%;
   margin: 0;
-  border: 2px solid transparent;
-  border-radius: 2.4em;
-  padding: 0.5em 1.2em;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  padding: 12px 24px;
   font: inherit;
   font-weight: 500;
   line-height: 1.25;
   text-decoration: none;
   cursor: pointer;
+  transition: 0.3s ease;
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -199,18 +206,17 @@ button.button:disabled {
 
 a.button.primary,
 button.button.primary {
-  border-color: var(--text-color);
-  background-color: var(--text-color);
-  color: var(--background-color);
+  border-color: var(--color-primary);
+  background-color: var(--color-primary);
+  color: #fff;
 }
 
 a.button.primary:hover,
 a.button.primary:focus-visible,
 button.button.primary:hover,
 button.button.primary:focus-visible {
-  border-color: var(--dark-color);
-  background-color: var(--dark-color);
-  color: var(--light-color);
+  border-color: var(--color-secondary);
+  background-color: var(--color-secondary);
 }
 
 a.button.primary[aria-disabled="true"],
@@ -226,18 +232,26 @@ button.button.primary:disabled:focus-visible {
 
 a.button.secondary,
 button.button.secondary {
-  border-color: var(--text-color);
-  background-color: transparent;
-  color: var(--text-color);
+  border-color: var(--color-secondary);
+  background-color: var(--color-background);
+  color: var(--color-primary);
 }
 
 a.button.secondary:hover,
 a.button.secondary:focus-visible,
 button.button.secondary:hover,
 button.button.secondary:focus-visible {
-  border-color: var(--dark-color);
-  background-color: var(--light-color);
-  color: var(--dark-color);
+  border-color: var(--color-secondary);
+  background-color: var(--color-secondary);
+  color: #fff;
+}
+
+a.button.primary::after,
+button.button.primary::after,
+a.button.secondary::after,
+button.button.secondary::after {
+  content: '→';
+  margin-left: 8px;
 }
 
 a.button.secondary[aria-disabled="true"],

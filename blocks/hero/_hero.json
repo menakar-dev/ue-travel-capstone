@@ -21,25 +21,57 @@
       "id": "hero",
       "fields": [
         {
+          "component": "text-input",
+          "valueType": "string",
+          "name": "heroContent_eyebrow",
+          "label": "Eyebrow"
+        },
+        {
+          "component": "text-input",
+          "valueType": "string",
+          "name": "heroContent_heading",
+          "label": "Heading"
+        },
+        {
+          "component": "text-area",
+          "valueType": "string",
+          "name": "heroContent_description",
+          "label": "Description"
+        },
+        {
           "component": "reference",
           "valueType": "string",
-          "name": "image",
-          "label": "Image",
+          "name": "backgroundImage",
+          "label": "Background Image",
           "multi": false
         },
         {
-          "component": "text",
+          "component": "text-input",
           "valueType": "string",
-          "name": "imageAlt",
-          "label": "Alt",
-          "value": ""
+          "name": "backgroundImageAlt",
+          "label": "Background Image Alt"
         },
         {
-          "component": "richtext",
-          "name": "text",
-          "value": "",
-          "label": "Text",
-          "valueType": "string"
+          "component": "text-input",
+          "valueType": "string",
+          "name": "heroContent_primaryCtaLabel",
+          "label": "Primary CTA Label"
+        },
+        {
+          "component": "aem-content",
+          "name": "heroContent_primaryCtaUrl",
+          "label": "Primary CTA URL"
+        },
+        {
+          "component": "text-input",
+          "valueType": "string",
+          "name": "heroContent_secondaryCtaLabel",
+          "label": "Secondary CTA Label"
+        },
+        {
+          "component": "aem-content",
+          "name": "heroContent_secondaryCtaUrl",
+          "label": "Secondary CTA URL"
         }
       ]
     }
