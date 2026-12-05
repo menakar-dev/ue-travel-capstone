@@ -26,7 +26,8 @@
 }
 
 .columns.columns-story-feature .columns-img-col img {
-  aspect-ratio: 1.82;
+  aspect-ratio: 1.87;
+  border-radius: 10px;
   object-fit: cover;
 }
 
