@@ -91,12 +91,13 @@
       },
       {
         "component": "select",
-        "name": "style",
+        "name": "textStyle",
         "label": "Style",
+        "value": "default",
         "options": [
           {
             "name": "Default",
-            "value": ""
+            "value": "default"
           },
           {
             "name": "Eyebrow",

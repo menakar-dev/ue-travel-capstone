@@ -1,6 +1,6 @@
 /* add global styles that can be loaded post LCP here */
 
-.text.eyebrow p {
+.text-variant-eyebrow p {
   display: inline-block;
   margin: 0 auto 18px;
   padding: 8px 26px;
@@ -15,7 +15,7 @@
 }
 
 @media (width <= 600px) {
-  .text.eyebrow p {
+  .text-variant-eyebrow p {
     margin-bottom: 16px;
     padding: 7px 18px;
     font-size: 13px;
