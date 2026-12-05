@@ -9,23 +9,7 @@
             "resourceType": "core/franklin/components/block/v1/block",
             "template": {
               "name": "Touristcard",
-              "model": "touristcard",
-              "filter": "touristcard"
-            }
-          }
-        }
-      }
-    },
-    {
-      "title": "Destination Card",
-      "id": "destination-card",
-      "plugins": {
-        "xwalk": {
-          "page": {
-            "resourceType": "core/franklin/components/block/v1/block/item",
-            "template": {
-              "name": "Destination Card",
-              "model": "destination-card"
+              "model": "touristcard"
             }
           }
         }
@@ -39,59 +23,107 @@
         {
           "component": "text-input",
           "valueType": "string",
-          "name": "heading",
+          "name": "header_heading",
           "label": "Heading"
         },
         {
           "component": "text-area",
           "valueType": "string",
-          "name": "description",
+          "name": "header_description",
           "label": "Description"
-        }
-      ]
-    },
-    {
-      "id": "destination-card",
-      "fields": [
+        },
         {
           "component": "reference",
           "valueType": "string",
-          "name": "image",
-          "label": "Image",
+          "name": "card1_image",
+          "label": "Card 1 - Image",
           "multi": false
         },
         {
           "component": "text-input",
           "valueType": "string",
-          "name": "imageAlt",
-          "label": "Image Alt Text"
+          "name": "card1_imageAlt",
+          "label": "Card 1 - Image Alt Text"
         },
         {
           "component": "text-input",
           "valueType": "string",
-          "name": "location",
-          "label": "Country / Location"
+          "name": "card1_location",
+          "label": "Card 1 - Country / Location"
         },
         {
           "component": "text-input",
           "valueType": "string",
-          "name": "title",
-          "label": "Destination"
+          "name": "card1_title",
+          "label": "Card 1 - Destination"
         },
         {
           "component": "aem-content",
-          "name": "link",
-          "label": "Destination Link"
+          "name": "card1_link",
+          "label": "Card 1 - Link"
+        },
+        {
+          "component": "reference",
+          "valueType": "string",
+          "name": "card2_image",
+          "label": "Card 2 - Image",
+          "multi": false
+        },
+        {
+          "component": "text-input",
+          "valueType": "string",
+          "name": "card2_imageAlt",
+          "label": "Card 2 - Image Alt Text"
+        },
+        {
+          "component": "text-input",
+          "valueType": "string",
+          "name": "card2_location",
+          "label": "Card 2 - Country / Location"
+        },
+        {
+          "component": "text-input",
+          "valueType": "string",
+          "name": "card2_title",
+          "label": "Card 2 - Destination"
+        },
+        {
+          "component": "aem-content",
+          "name": "card2_link",
+          "label": "Card 2 - Link"
+        },
+        {
+          "component": "reference",
+          "valueType": "string",
+          "name": "card3_image",
+          "label": "Card 3 - Image",
+          "multi": false
+        },
+        {
+          "component": "text-input",
+          "valueType": "string",
+          "name": "card3_imageAlt",
+          "label": "Card 3 - Image Alt Text"
+        },
+        {
+          "component": "text-input",
+          "valueType": "string",
+          "name": "card3_location",
+          "label": "Card 3 - Country / Location"
+        },
+        {
+          "component": "text-input",
+          "valueType": "string",
+          "name": "card3_title",
+          "label": "Card 3 - Destination"
+        },
+        {
+          "component": "aem-content",
+          "name": "card3_link",
+          "label": "Card 3 - Link"
         }
       ]
     }
   ],
-  "filters": [
-    {
-      "id": "touristcard",
-      "components": [
-        "destination-card"
-      ]
-    }
-  ]
+  "filters": []
 }
