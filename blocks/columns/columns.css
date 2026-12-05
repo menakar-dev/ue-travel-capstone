@@ -17,6 +17,7 @@
 
 .columns > div > .columns-img-col img {
   display: block;
+  border-radius: 12px;
 }
 
 .columns.columns-story-feature .columns-img-col picture {
