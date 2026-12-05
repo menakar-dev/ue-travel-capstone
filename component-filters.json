@@ -14,6 +14,7 @@
       "title",
       "hero",
       "eyebrow-text",
+      "touristcard",
       "cards",
       "columns",
       "fragment"
@@ -39,6 +40,12 @@
       "button",
       "title",
       "eyebrow-text"
+    ]
+  },
+  {
+    "id": "touristcard",
+    "components": [
+      "destination-card"
     ]
   }
 ]

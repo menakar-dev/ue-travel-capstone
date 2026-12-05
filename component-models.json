@@ -301,5 +301,57 @@
         "label": "Secondary CTA URL"
       }
     ]
+  },
+  {
+    "id": "touristcard",
+    "fields": [
+      {
+        "component": "text-input",
+        "valueType": "string",
+        "name": "heading",
+        "label": "Heading"
+      },
+      {
+        "component": "text-area",
+        "valueType": "string",
+        "name": "description",
+        "label": "Description"
+      }
+    ]
+  },
+  {
+    "id": "destination-card",
+    "fields": [
+      {
+        "component": "reference",
+        "valueType": "string",
+        "name": "image",
+        "label": "Image",
+        "multi": false
+      },
+      {
+        "component": "text-input",
+        "valueType": "string",
+        "name": "imageAlt",
+        "label": "Image Alt Text"
+      },
+      {
+        "component": "text-input",
+        "valueType": "string",
+        "name": "location",
+        "label": "Country / Location"
+      },
+      {
+        "component": "text-input",
+        "valueType": "string",
+        "name": "title",
+        "label": "Destination"
+      },
+      {
+        "component": "aem-content",
+        "name": "link",
+        "label": "Destination Link"
+      }
+    ]
   }
 ]
