@@ -9,7 +9,7 @@
   display: grid;
   place-items: center;
   box-sizing: border-box;
-  min-height: clamp(520px, 66vw, 720px);
+  min-height: clamp(520px, 66vw, 515px);
   padding: 64px 32px;
   background-color: var(--color-sage);
   overflow: hidden;
