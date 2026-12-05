@@ -20,6 +20,12 @@
       "id": "text",
       "fields": [
         {
+          "component": "richtext",
+          "name": "text",
+          "label": "Text",
+          "valueType": "string"
+        },
+        {
           "component": "select",
           "name": "style",
           "label": "Style",
