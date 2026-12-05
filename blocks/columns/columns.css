@@ -22,12 +22,12 @@
 .columns.columns-story-feature .columns-img-col picture {
   display: block;
   overflow: hidden;
-  border-radius: 10px;
+  border-radius: 12px;
 }
 
 .columns.columns-story-feature .columns-img-col img {
   aspect-ratio: 1.87;
-  border-radius: 10px;
+  border-radius: 12px;
   object-fit: cover;
 }
 
