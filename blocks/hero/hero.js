@@ -42,11 +42,11 @@ export default function decorate(block) {
   for (let index = 3; index + 1 < fields.length; index += 2) {
     const label = fields[index];
     const link = fields[index + 1];
-    if (!link.matches('a') || !label.textContent.trim()) continue;
-
-    link.textContent = label.textContent.trim();
-    link.classList.add('button', ctas.children.length === 0 ? 'primary' : 'secondary');
-    ctas.append(link);
+    if (link.matches('a') && label.textContent.trim()) {
+      link.textContent = label.textContent.trim();
+      link.classList.add('button', ctas.children.length === 0 ? 'primary' : 'secondary');
+      ctas.append(link);
+    }
   }
 
   if (ctas.children.length) content.append(ctas);
