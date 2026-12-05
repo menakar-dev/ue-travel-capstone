@@ -1,4 +1,6 @@
-export default function decorate(block) {
+import { decorateBlock, loadBlock } from '../../scripts/aem.js';
+
+export default async function decorate(block) {
   const cols = [...block.firstElementChild.children];
   block.classList.add(`columns-${cols.length}-cols`);
 
@@ -15,4 +17,8 @@ export default function decorate(block) {
       }
     });
   });
+
+  const eyebrowTextBlocks = [...block.querySelectorAll('.eyebrow-text')];
+  eyebrowTextBlocks.forEach(decorateBlock);
+  await Promise.all(eyebrowTextBlocks.map(loadBlock));
 }
