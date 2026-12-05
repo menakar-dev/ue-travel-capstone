@@ -16,18 +16,18 @@ export default function decorate(block) {
   const headingSource = copyFields[0];
   const descriptionSource = copyFields[1];
   const content = document.createElement('div');
-  content.className = 'nextgetaway-content';
+  content.className = 'next-getaway-content';
 
   if (headingSource) {
     const heading = document.createElement('h2');
-    heading.className = 'nextgetaway-title';
+    heading.className = 'next-getaway-title';
     heading.textContent = headingSource.textContent.trim();
     moveInstrumentation(headingSource, heading);
     content.append(heading);
   }
 
   if (descriptionSource) {
-    descriptionSource.classList.add('nextgetaway-description');
+    descriptionSource.classList.add('next-getaway-description');
     content.append(descriptionSource);
   }
 
@@ -37,7 +37,7 @@ export default function decorate(block) {
   const link = ctaCell?.querySelector('a');
 
   if (link?.getAttribute('href')) {
-    link.classList.add('button', 'primary', 'nextgetaway-cta');
+    link.classList.add('button', 'primary', 'next-getaway-cta');
     if (ctaLabel) {
       const label = document.createElement('span');
       label.textContent = ctaLabel.textContent.trim();
