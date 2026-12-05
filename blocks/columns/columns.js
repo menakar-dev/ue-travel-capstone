@@ -21,4 +21,8 @@ export default async function decorate(block) {
   const eyebrowTextBlocks = [...block.querySelectorAll('.eyebrow-text')];
   eyebrowTextBlocks.forEach(decorateBlock);
   await Promise.all(eyebrowTextBlocks.map(loadBlock));
+
+  if (block.querySelector('.columns-img-col') && block.querySelector('.eyebrow-text.eyebrow')) {
+    block.classList.add('columns-story-feature');
+  }
 }
