@@ -38,6 +38,10 @@
             {
               "name": "Eyebrow",
               "value": "eyebrow"
+            },
+            {
+              "name": "Text Align Center",
+              "value": "text-align-center"
             }
           ]
         }
