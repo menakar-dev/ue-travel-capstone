@@ -13,6 +13,13 @@ footer .footer p {
   margin: 0;
 }
 
+footer .footer .columns > div > div:first-child img {
+  display: block;
+  width: min(100%, 260px);
+  height: auto;
+  object-fit: contain;
+}
+
 @media (width >= 900px) {
   footer .footer > div {
     padding: 40px 32px 24px;
