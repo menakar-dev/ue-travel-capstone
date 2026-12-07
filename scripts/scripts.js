@@ -11,6 +11,52 @@ import {
   loadCSS,
 } from './aem.js';
 
+const inlineIconNames = new Set([
+  '01-handpicked-destinations',
+  '02-helpful-travel-guides',
+  '03-travel-inspiration',
+  '04-explore-the-world',
+  'search',
+]);
+
+function decorateInlineIconTokens(root) {
+  const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+  const textNodes = [];
+  let node = walker.nextNode();
+
+  while (node) {
+    if (!node.parentElement.closest('code, pre, script, style, textarea, .icon')) {
+      textNodes.push(node);
+    }
+    node = walker.nextNode();
+  }
+
+  textNodes.forEach((textNode) => {
+    const text = textNode.textContent;
+    const tokenPattern = /:([a-z0-9]+(?:-[a-z0-9]+)*):/g;
+    const fragment = document.createDocumentFragment();
+    let lastIndex = 0;
+    let match = tokenPattern.exec(text);
+
+    while (match) {
+      if (inlineIconNames.has(match[1])) {
+        fragment.append(document.createTextNode(text.slice(lastIndex, match.index)));
+        const icon = document.createElement('span');
+        icon.classList.add('icon', `icon-${match[1]}`);
+        icon.setAttribute('aria-hidden', 'true');
+        fragment.append(icon);
+        lastIndex = tokenPattern.lastIndex;
+      }
+      match = tokenPattern.exec(text);
+    }
+
+    if (lastIndex) {
+      fragment.append(document.createTextNode(text.slice(lastIndex)));
+      textNode.replaceWith(fragment);
+    }
+  });
+}
+
 /**
  * Moves all the attributes from a given elmenet to another given element.
  * @param {Element} from the element to copy attributes from
@@ -115,6 +161,7 @@ export function decorateButtons(main) {
  */
 // eslint-disable-next-line import/prefer-default-export
 export function decorateMain(main) {
+  decorateInlineIconTokens(main);
   decorateIcons(main);
   buildAutoBlocks(main);
   decorateSections(main);
