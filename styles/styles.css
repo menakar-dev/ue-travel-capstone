@@ -110,12 +110,13 @@ h3,
 h4,
 h5,
 h6 {
-  margin-top: 0.8em;
+  margin-top: 0.3em;
   margin-bottom: 0.25em;
   font-family: var(--heading-font-family);
   font-weight: 600;
   line-height: 1.25;
   scroll-margin: 40px;
+  color: var(--color-primary);
 }
 
 h1 { font-size: var(--heading-font-size-xxl); }
@@ -133,6 +134,7 @@ pre,
 blockquote {
   margin-top: 0.8em;
   margin-bottom: 0.25em;
+  color: var(--color-primary);
 }
 
 code,
