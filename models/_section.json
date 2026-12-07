@@ -39,6 +39,12 @@
               "value": "text-align-center"
             }
           ]
+        },
+        {
+          "component": "text",
+          "name": "id",
+          "label": "ID",
+          "description": "Use this value as the section ID for in-page links, such as #destinations."
         }
       ]
     }

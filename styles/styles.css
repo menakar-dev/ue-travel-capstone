@@ -324,6 +324,10 @@ main > .section {
   margin: 40px 0;
 }
 
+main > .section[id] {
+  scroll-margin-top: calc(var(--nav-height) + 16px);
+}
+
 main > .section:has(.hero-content) {
   margin-bottom: 0;
 }

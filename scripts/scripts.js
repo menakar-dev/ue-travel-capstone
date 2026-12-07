@@ -57,6 +57,13 @@ function decorateInlineIconTokens(root) {
   });
 }
 
+function decorateSectionIds(main) {
+  main.querySelectorAll(':scope > .section[data-id]').forEach((section) => {
+    const id = section.dataset.id.trim();
+    if (id) section.id = id;
+  });
+}
+
 /**
  * Moves all the attributes from a given elmenet to another given element.
  * @param {Element} from the element to copy attributes from
@@ -165,6 +172,7 @@ export function decorateMain(main) {
   decorateIcons(main);
   buildAutoBlocks(main);
   decorateSections(main);
+  decorateSectionIds(main);
   decorateBlocks(main);
   decorateButtons(main);
 }
