@@ -20,6 +20,11 @@ footer .footer .columns > div > div:first-child img {
   object-fit: contain;
 }
 
+footer .footer > div > .section:last-child {
+  text-align: center;
+  margin-top: 50px;
+}
+
 @media (width >= 900px) {
   footer .footer > div {
     padding: 40px 32px 24px;
