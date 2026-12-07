@@ -163,6 +163,10 @@
           {
             "name": "Highlight",
             "value": "highlight"
+          },
+          {
+            "name": "Text Align Center",
+            "value": "text-align-center"
           }
         ]
       }
