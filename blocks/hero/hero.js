@@ -60,15 +60,20 @@ export default function decorate(block) {
   const ctas = document.createElement('div');
   ctas.className = 'hero-ctas';
 
-  for (let index = 3; index + 1 < fields.length; index += 2) {
-    const label = fields[index];
-    const link = fields[index + 1];
-    if (link.matches('a') && label.textContent.trim()) {
-      link.textContent = label.textContent.trim();
-      link.classList.add('button', ctas.children.length === 0 ? 'primary' : 'secondary');
-      ctas.append(link);
-    }
-  }
+  fields.slice(3).forEach((field, index) => {
+    if (!field.matches('a')) return;
+
+    const label = fields[index + 2];
+    if (!label?.textContent.trim()) return;
+
+    const authoredStyle = fields[index + 4]?.textContent.trim().toLowerCase();
+    const fallbackStyle = ctas.children.length === 0 ? 'primary' : 'secondary';
+    const style = ['primary', 'secondary'].includes(authoredStyle) ? authoredStyle : fallbackStyle;
+
+    field.textContent = label.textContent.trim();
+    field.classList.add('button', style);
+    ctas.append(field);
+  });
 
   if (ctas.children.length) content.append(ctas);
 
