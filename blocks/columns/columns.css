@@ -56,71 +56,6 @@
   line-height: 1.55;
 }
 
-.columns.columns-story-feature .columns-img-col picture {
-  display: block;
-  overflow: hidden;
-  border-radius: 12px;
-}
-
-.columns.columns-story-feature .columns-img-col img {
-  aspect-ratio: 1.87;
-  border-radius: 12px;
-  object-fit: cover;
-}
-
-.columns.columns-story-feature > div > div:not(.columns-img-col) {
-  align-self: center;
-}
-
-.columns.columns-story-feature .eyebrow-text .eyebrow-text-label {
-  display: inline-flex;
-  align-items: center;
-  margin: 0 0 14px;
-  padding: 0;
-  background: none;
-  clip-path: none;
-  color: var(--color-primary);
-  font-size: clamp(12px, 1.1vw, 15px);
-}
-
-.columns.columns-story-feature .eyebrow-text .eyebrow-text-label::after {
-  display: inline-block;
-  width: 40px;
-  height: 1px;
-  margin-left: 12px;
-  background: #b6a887;
-  content: '';
-}
-
-.columns.columns-story-feature > div > div:not(.columns-img-col) h1,
-.columns.columns-story-feature > div > div:not(.columns-img-col) h2,
-.columns.columns-story-feature > div > div:not(.columns-img-col) h3,
-.columns.columns-story-feature > div > div:not(.columns-img-col) h4,
-.columns.columns-story-feature > div > div:not(.columns-img-col) h5,
-.columns.columns-story-feature > div > div:not(.columns-img-col) h6 {
-  margin: 0 0 12px;
-  color: var(--color-primary);
-  line-height: 1.15;
-}
-
-.columns.columns-story-feature > div > div:not(.columns-img-col) p:not(.button-wrapper, .eyebrow-text-label) {
-  margin: 0 0 16px;
-  color: var(--color-text);
-  font-size: clamp(15px, 1.25vw, 18px);
-  font-style: normal;
-  line-height: 1.5;
-}
-
-.columns.columns-story-feature > div > div:not(.columns-img-col) p:not(.button-wrapper, .eyebrow-text-label) em {
-  font-style: inherit;
-}
-
-.columns.columns-story-feature a.button {
-  border-radius: 4px;
-  padding: 10px 20px;
-  font-size: clamp(14px, 1.1vw, 16px);
-}
-
 @media (width >= 900px) {
   .columns > div {
     align-items: center;
@@ -133,9 +68,6 @@
     order: unset;
   }
 
-  .columns.columns-story-feature > div {
-    gap: 32px;
-  }
 }
 
 @media (width <= 600px) {

@@ -1,6 +1,4 @@
-import { decorateBlock, loadBlock } from '../../scripts/aem.js';
-
-export default async function decorate(block) {
+export default function decorate(block) {
   const cols = [...block.firstElementChild.children];
   block.classList.add(`columns-${cols.length}-cols`);
 
@@ -17,12 +15,4 @@ export default async function decorate(block) {
       }
     });
   });
-
-  const eyebrowTextBlocks = [...block.querySelectorAll('.eyebrow-text')];
-  eyebrowTextBlocks.forEach(decorateBlock);
-  await Promise.all(eyebrowTextBlocks.map(loadBlock));
-
-  if (block.querySelector('.columns-img-col') && block.querySelector('.eyebrow-text')) {
-    block.classList.add('columns-story-feature');
-  }
 }
