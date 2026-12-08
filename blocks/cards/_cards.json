@@ -43,11 +43,27 @@
           "multi": false
         },
         {
-          "component": "richtext",
-          "name": "text",
-          "value": "",
-          "label": "Text",
-          "valueType": "string"
+          "component": "text-input",
+          "valueType": "string",
+          "name": "content_eyebrow",
+          "label": "Eyebrow"
+        },
+        {
+          "component": "text-input",
+          "valueType": "string",
+          "name": "content_title",
+          "label": "Title"
+        },
+        {
+          "component": "text-area",
+          "valueType": "string",
+          "name": "content_description",
+          "label": "Description"
+        },
+        {
+          "component": "aem-content",
+          "name": "link",
+          "label": "Link"
         }
       ]
     }
