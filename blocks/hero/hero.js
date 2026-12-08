@@ -60,13 +60,13 @@ export default function decorate(block) {
   const ctas = document.createElement('div');
   ctas.className = 'hero-ctas';
 
-  fields.slice(3).forEach((field, index) => {
+  fields.forEach((field, index) => {
     if (!field.matches('a')) return;
 
-    const label = fields[index + 2];
+    const label = fields[index - 1];
     if (!label?.textContent.trim()) return;
 
-    const authoredStyle = fields[index + 4]?.textContent.trim().toLowerCase();
+    const authoredStyle = fields[index + 1]?.textContent.trim().toLowerCase();
     const fallbackStyle = ctas.children.length === 0 ? 'primary' : 'secondary';
     const style = ['primary', 'secondary'].includes(authoredStyle) ? authoredStyle : fallbackStyle;
 

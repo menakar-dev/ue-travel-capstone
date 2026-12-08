@@ -87,32 +87,6 @@
   gap: 16px;
 }
 
-.hero-ctas a.button.primary,
-.hero-ctas a.button.primary:hover,
-.hero-ctas a.button.primary:focus-visible {
-  border-color: var(--color-secondary);
-  background-color: var(--color-secondary);
-  color: var(--color-primary);
-}
-
-.hero-ctas a.button.secondary,
-.hero-ctas a.button.secondary:hover,
-.hero-ctas a.button.secondary:focus-visible {
-  border-color: #fff;
-  background-color: transparent;
-  color: #fff;
-}
-
-.hero-ctas a.button.secondary::after {
-  content: none;
-  margin-left: 0;
-}
-
-.hero-ctas a.button:focus-visible {
-  outline: 3px solid #fff;
-  outline-offset: 3px;
-}
-
 @media (width <= 600px) {
   .hero {
     min-height: 540px;
@@ -142,7 +116,7 @@
     margin: 0 auto;
   }
 
-  .hero-ctas a.button {
+  .hero-ctas > a {
     width: 100%;
     white-space: normal;
   }
