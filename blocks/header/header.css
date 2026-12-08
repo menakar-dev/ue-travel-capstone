@@ -11,7 +11,8 @@ header nav {
   display: grid;
   grid-template:
     'hamburger brand tools' var(--nav-height)
-    'sections sections sections' 1fr / auto 1fr auto;
+    'sections sections sections' auto
+    'cta cta cta' auto / auto 1fr auto;
   align-items: center;
   gap: 0 24px;
   margin: auto;
@@ -23,28 +24,32 @@ header nav {
 
 header nav[aria-expanded='true'] {
   grid-template:
-    'hamburger brand' var(--nav-height)
-    'sections sections' 1fr
-    'tools tools' var(--nav-height) / auto 1fr;
+    'hamburger brand tools' var(--nav-height)
+    'sections sections sections' 1fr
+    'cta cta cta' auto / auto 1fr auto;
+  height: auto;
   overflow-y: auto;
   min-height: 100dvh;
 }
 
-@media (width >= 900px) {
+@media (width >= 1200px) {
   header .nav-wrapper {
     position: relative;
   }
 
   header nav {
-    display: flex;
-    justify-content: space-between;
-    gap: 0 32px;
-    max-width: 1264px;
-    padding: 0 32px;
+    grid-template: 'brand sections tools cta' var(--nav-height) / auto minmax(0, 1fr) auto auto;
+    gap: 0 clamp(24px, 2vw, 40px);
+    width: 100%;
+    max-width: 1920px;
+    height: auto;
+    min-height: 96px;
+    padding: 12px clamp(24px, 3.5vw, 64px);
   }
 
   header nav[aria-expanded='true'] {
-    min-height: 0;
+    grid-template: 'brand sections tools cta' var(--nav-height) / auto minmax(0, 1fr) auto auto;
+    min-height: 96px;
     overflow: visible;
   }
 }
@@ -132,7 +137,7 @@ header nav[aria-expanded='true'] .nav-hamburger-icon::after {
   transform: rotate(-45deg);
 }
 
-@media (width >= 900px) {
+@media (width >= 1200px) {
   header nav .nav-hamburger {
     display: none;
     visibility: hidden;
@@ -167,6 +172,16 @@ header nav[aria-expanded='true'] .nav-sections {
   align-self: start;
 }
 
+header nav .nav-cta {
+  grid-area: cta;
+  display: none;
+}
+
+header nav[aria-expanded='true'] .nav-cta {
+  display: block;
+  justify-self: center;
+}
+
 header nav .nav-sections ul {
   list-style: none;
   padding-left: 0;
@@ -185,15 +200,45 @@ header nav .nav-sections ul > li > ul > li {
   font-weight: 400;
 }
 
-@media (width >= 900px) {
+@media (width >= 1200px) {
   header nav .nav-sections {
     display: block;
     visibility: visible;
+    min-width: 0;
     white-space: nowrap;
   }
 
   header nav[aria-expanded='true'] .nav-sections {
     align-self: unset;
+  }
+
+  header nav .nav-brand img {
+    width: clamp(120px, 9vw, 168px);
+  }
+
+  header nav .nav-sections .default-content-wrapper > ul {
+    display: flex;
+    gap: clamp(20px, 1.7vw, 32px);
+    margin: 0;
+    font-size: clamp(16px, 1.1vw, 22px);
+  }
+
+  header nav .nav-tools .icon {
+    width: 28px;
+    height: 28px;
+  }
+
+  header nav .nav-cta {
+    display: block;
+  }
+
+  header nav .nav-cta .button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: clamp(12px, 1vw, 18px) clamp(20px, 1.8vw, 34px);
+    font-size: clamp(16px, 1.15vw, 22px);
+    white-space: nowrap;
   }
 
   header nav .nav-sections .nav-drop {
@@ -220,12 +265,6 @@ header nav .nav-sections ul > li > ul > li {
     top: unset;
     bottom: 0.5em;
     transform: rotate(315deg);
-  }
-
-  header nav .nav-sections ul {
-    display: flex;
-    gap: 24px;
-    margin: 0;
   }
 
   header nav .nav-sections .default-content-wrapper > ul > li {
