@@ -140,7 +140,7 @@
 .cards .cards-card-link:hover,
 .cards .cards-card-link:focus-visible {
   background-color: var(--color-secondary);
-  color: #fff;
+  color: var(--color-primary);
   text-decoration: none;
 }
 

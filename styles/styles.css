@@ -227,6 +227,7 @@ button.button.primary:hover,
 button.button.primary:focus-visible {
   border-color: var(--color-secondary);
   background-color: var(--color-secondary);
+  color: var(--color-primary);
 }
 
 a.button.primary[aria-disabled="true"],
@@ -253,7 +254,7 @@ button.button.secondary:hover,
 button.button.secondary:focus-visible {
   border-color: var(--color-secondary);
   background-color: var(--color-secondary);
-  color: #fff;
+  color: var(--color-primary);
 }
 
 a.button.primary::after,

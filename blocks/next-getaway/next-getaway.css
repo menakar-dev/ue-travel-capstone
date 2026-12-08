@@ -62,7 +62,7 @@
   border-color: var(--color-secondary);
   padding: 7px 13px;
   background-color: var(--color-secondary);
-  color: #fff;
+  color: var(--color-primary);
   font-size: 12px;
 }
 

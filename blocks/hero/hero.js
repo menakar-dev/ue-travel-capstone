@@ -22,6 +22,8 @@ function createTextElement(tagName, className, source) {
  */
 export default function decorate(block) {
   const picture = block.querySelector('picture');
+  const image = picture?.querySelector('img');
+  if (image) image.fetchPriority = 'high';
   const fields = getContentElements(block);
   if (!fields.length) return;
 
