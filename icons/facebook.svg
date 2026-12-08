@@ -1,4 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Facebook">
-  <circle cx="32" cy="32" r="27" fill="none" stroke="#FFFFFF" stroke-width="3.5"/>
-  <path fill="#FFFFFF" d="M36.2 55V35.1h6.7l1-7.8h-7.7v-5c0-2.3.7-3.9 3.9-3.9h4.1v-7a54 54 0 0 0-6-.3c-6 0-10.1 3.7-10.1 10.5v5.7h-6.8v7.8h6.8V55h8.1Z"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Facebook"><circle cx="32" cy="32" r="27" stroke="#073B22" stroke-width="4"/><path fill="#073B22" d="M36.5 55V35.4h6.6l1-7.6h-7.6v-4.9c0-2.2.7-3.7 3.8-3.7h4.1v-6.9c-.7-.1-3.1-.3-5.9-.3-5.9 0-9.9 3.6-9.9 10.2v5.6h-6.7v7.6h6.7V55h7.9Z"/></svg>
