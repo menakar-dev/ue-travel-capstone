@@ -20,6 +20,42 @@
   border-radius: 12px;
 }
 
+[id='Planningbyseason'] .columns.columns-3-cols > div {
+  align-items: stretch;
+  gap: 20px;
+}
+
+[id='Planningbyseason'] .columns.columns-3-cols > div > div {
+  box-sizing: border-box;
+  align-self: stretch;
+  padding: 24px;
+  border: 1px solid rgb(255 255 255 / 8%);
+  border-radius: 12px;
+  background-color: #10251c;
+  color: #e6ece8;
+}
+
+[id='Planningbyseason'] .columns.columns-3-cols > div > div h1,
+[id='Planningbyseason'] .columns.columns-3-cols > div > div h2,
+[id='Planningbyseason'] .columns.columns-3-cols > div > div h3,
+[id='Planningbyseason'] .columns.columns-3-cols > div > div h4,
+[id='Planningbyseason'] .columns.columns-3-cols > div > div h5,
+[id='Planningbyseason'] .columns.columns-3-cols > div > div h6 {
+  margin: 0 0 14px;
+  color: #fff;
+  font-size: clamp(16px, 1.4vw, 20px);
+  letter-spacing: 0.04em;
+  line-height: 1.25;
+  text-transform: uppercase;
+}
+
+[id='Planningbyseason'] .columns.columns-3-cols > div > div p:not(.button-wrapper) {
+  margin: 0;
+  color: #c5d0c9;
+  font-size: clamp(13px, 1vw, 15px);
+  line-height: 1.55;
+}
+
 .columns.columns-story-feature .columns-img-col picture {
   display: block;
   overflow: hidden;
@@ -99,5 +135,15 @@
 
   .columns.columns-story-feature > div {
     gap: 32px;
+  }
+}
+
+@media (width <= 600px) {
+  [id='Planningbyseason'] .columns.columns-3-cols > div {
+    gap: 16px;
+  }
+
+  [id='Planningbyseason'] .columns.columns-3-cols > div > div {
+    padding: 20px;
   }
 }
