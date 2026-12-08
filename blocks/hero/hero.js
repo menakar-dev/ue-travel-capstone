@@ -1,3 +1,6 @@
+import { createOptimizedPicture } from '../../scripts/aem.js';
+import { moveInstrumentation } from '../../scripts/scripts.js';
+
 function getContentElements(parent) {
   return [...parent.children].flatMap((element) => {
     if (element.matches('picture') || element.querySelector('picture')) return [];
@@ -21,9 +24,25 @@ function createTextElement(tagName, className, source) {
  * @param {Element} block The hero block element
  */
 export default function decorate(block) {
-  const picture = block.querySelector('picture');
+  let picture = block.querySelector('picture');
   const image = picture?.querySelector('img');
-  if (image) image.fetchPriority = 'high';
+  if (picture && image?.src) {
+    const optimizedPicture = createOptimizedPicture(
+      image.src,
+      image.alt,
+      true,
+      [
+        { media: '(min-width: 1200px)', width: '1600' },
+        { media: '(min-width: 600px)', width: '1000' },
+        { width: '750' },
+      ],
+    );
+    moveInstrumentation(picture, optimizedPicture);
+    moveInstrumentation(image, optimizedPicture.querySelector('img'));
+    optimizedPicture.querySelector('img').fetchPriority = 'high';
+    picture.replaceWith(optimizedPicture);
+    picture = optimizedPicture;
+  }
   const fields = getContentElements(block);
   if (!fields.length) return;
 

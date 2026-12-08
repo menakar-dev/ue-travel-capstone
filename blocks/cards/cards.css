@@ -59,8 +59,8 @@
 
 .cards > ul > li::after {
   position: absolute;
-  inset: 30% 0 0;
-  background: linear-gradient(180deg, transparent, rgb(0 0 0 / 82%));
+  inset: 0;
+  background: linear-gradient(180deg, rgb(7 59 34 / 24%) 0%, rgb(7 59 34 / 72%) 36%, rgb(3 42 30 / 94%) 100%);
   content: '';
   pointer-events: none;
 }
