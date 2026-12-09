@@ -68,7 +68,9 @@ export default function decorate(block) {
 
     const authoredStyle = fields[index + 1]?.textContent.trim().toLowerCase();
     const fallbackStyle = ctas.children.length === 0 ? 'primary' : 'secondary';
-    const style = ['primary', 'secondary'].includes(authoredStyle) ? authoredStyle : fallbackStyle;
+    const style = ['primary', 'secondary', 'tertiary'].includes(authoredStyle)
+      ? authoredStyle
+      : fallbackStyle;
 
     field.textContent = label.textContent.trim();
     field.classList.add('button', style);
