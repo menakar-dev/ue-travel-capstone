@@ -20,12 +20,12 @@
   border-radius: 12px;
 }
 
-[id='Planningbyseason'] .columns.columns-3-cols > div {
+:is([id='Planningbyseason'] .columns.columns-3-cols, .columns.styled-column) > div {
   align-items: stretch;
   gap: 20px;
 }
 
-[id='Planningbyseason'] .columns.columns-3-cols > div > div {
+:is([id='Planningbyseason'] .columns.columns-3-cols, .columns.styled-column) > div > div {
   box-sizing: border-box;
   align-self: stretch;
   padding: 24px;
@@ -35,12 +35,12 @@
   color: #e6ece8;
 }
 
-[id='Planningbyseason'] .columns.columns-3-cols > div > div h1,
-[id='Planningbyseason'] .columns.columns-3-cols > div > div h2,
-[id='Planningbyseason'] .columns.columns-3-cols > div > div h3,
-[id='Planningbyseason'] .columns.columns-3-cols > div > div h4,
-[id='Planningbyseason'] .columns.columns-3-cols > div > div h5,
-[id='Planningbyseason'] .columns.columns-3-cols > div > div h6 {
+:is([id='Planningbyseason'] .columns.columns-3-cols, .columns.styled-column) > div > div h1,
+:is([id='Planningbyseason'] .columns.columns-3-cols, .columns.styled-column) > div > div h2,
+:is([id='Planningbyseason'] .columns.columns-3-cols, .columns.styled-column) > div > div h3,
+:is([id='Planningbyseason'] .columns.columns-3-cols, .columns.styled-column) > div > div h4,
+:is([id='Planningbyseason'] .columns.columns-3-cols, .columns.styled-column) > div > div h5,
+:is([id='Planningbyseason'] .columns.columns-3-cols, .columns.styled-column) > div > div h6 {
   margin: 0 0 14px;
   color: #fff;
   font-size: clamp(16px, 1.4vw, 20px);
@@ -49,7 +49,7 @@
   text-transform: uppercase;
 }
 
-[id='Planningbyseason'] .columns.columns-3-cols > div > div p:not(.button-wrapper) {
+:is([id='Planningbyseason'] .columns.columns-3-cols, .columns.styled-column) > div > div p:not(.button-wrapper) {
   margin: 0;
   color: #c5d0c9;
   font-size: clamp(13px, 1vw, 15px);
@@ -71,11 +71,11 @@
 }
 
 @media (width <= 600px) {
-  [id='Planningbyseason'] .columns.columns-3-cols > div {
+  :is([id='Planningbyseason'] .columns.columns-3-cols, .columns.styled-column) > div {
     gap: 16px;
   }
 
-  [id='Planningbyseason'] .columns.columns-3-cols > div > div {
+  :is([id='Planningbyseason'] .columns.columns-3-cols, .columns.styled-column) > div > div {
     padding: 20px;
   }
 }
