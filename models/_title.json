@@ -8,8 +8,7 @@
           "page": {
             "resourceType": "core/franklin/components/title/v1/title",
             "template": {
-              "model": "title",
-              "titleStyle": "default"
+              "model": "title"
             }
           }
         }
@@ -53,26 +52,6 @@
             {
               "name": "h6",
               "value": "h6"
-            }
-          ]
-        },
-        {
-          "component": "select",
-          "name": "titleStyle",
-          "label": "Style",
-          "value": "default",
-          "options": [
-            {
-              "name": "Default",
-              "value": "default"
-            },
-            {
-              "name": "Text Align Center",
-              "value": "text-align-center"
-            },
-            {
-              "name": "Decorative Divider Heading (Centered)",
-              "value": "decorative-divider-heading"
             }
           ]
         }

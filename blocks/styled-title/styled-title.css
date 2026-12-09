@@ -1,0 +1,30 @@
+.styled-title .styled-title-heading.text-align-center {
+  text-align: center;
+}
+
+.styled-title .styled-title-heading.decorative-divider-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(12px, 2vw, 24px);
+  text-align: center;
+}
+
+.styled-title .styled-title-heading.decorative-divider-heading::before,
+.styled-title .styled-title-heading.decorative-divider-heading::after {
+  height: 1px;
+  flex: 0 1 60px;
+  background-color: #9bab9f;
+  content: '';
+}
+
+@media (width <= 480px) {
+  .styled-title .styled-title-heading.decorative-divider-heading {
+    gap: 10px;
+  }
+
+  .styled-title .styled-title-heading.decorative-divider-heading::before,
+  .styled-title .styled-title-heading.decorative-divider-heading::after {
+    flex-basis: 28px;
+  }
+}
