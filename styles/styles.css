@@ -257,10 +257,28 @@ button.button.secondary:focus-visible {
   color: var(--color-primary);
 }
 
+a.button.tertiary,
+button.button.tertiary {
+  border-color: var(--color-secondary);
+  background-color: var(--color-secondary);
+  color: var(--color-primary);
+}
+
+a.button.tertiary:hover,
+a.button.tertiary:focus-visible,
+button.button.tertiary:hover,
+button.button.tertiary:focus-visible {
+  border-color: var(--color-primary);
+  background-color: var(--color-primary);
+  color: #fff;
+}
+
 a.button.primary::after,
 button.button.primary::after,
 a.button.secondary::after,
-button.button.secondary::after {
+a.button.tertiary::after,
+button.button.secondary::after,
+button.button.tertiary::after {
   content: '→';
   margin-left: 8px;
 }
@@ -271,6 +289,17 @@ a.button.secondary[aria-disabled="true"]:focus-visible,
 button.button.secondary:disabled,
 button.button.secondary:disabled:hover,
 button.button.secondary:disabled:focus-visible {
+  background-color: var(--light-color);
+  border-color: var(--light-color);
+  color: var(--dark-color);
+}
+
+a.button.tertiary[aria-disabled="true"],
+a.button.tertiary[aria-disabled="true"]:hover,
+a.button.tertiary[aria-disabled="true"]:focus-visible,
+button.button.tertiary:disabled,
+button.button.tertiary:disabled:hover,
+button.button.tertiary:disabled:focus-visible {
   background-color: var(--light-color);
   border-color: var(--light-color);
   color: var(--dark-color);
