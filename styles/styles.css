@@ -126,16 +126,20 @@ h4 { font-size: var(--heading-font-size-m); }
 h5 { font-size: var(--heading-font-size-s); }
 h6 { font-size: var(--heading-font-size-xs); }
 
-.title-variant-text-align-center {
+.title-variant-text-align-center,
+.text-align-center {
   text-align: center;
 }
 
-.title-variant-decorative-divider-heading {
+.title-variant-decorative-divider-heading,
+.decorative-divider-heading {
   text-align: center;
 }
 
 .title-variant-decorative-divider-heading:is(h1, h2, h3, h4, h5, h6),
-.title-variant-decorative-divider-heading :is(h1, h2, h3, h4, h5, h6) {
+.title-variant-decorative-divider-heading :is(h1, h2, h3, h4, h5, h6),
+.decorative-divider-heading:is(h1, h2, h3, h4, h5, h6),
+.decorative-divider-heading :is(h1, h2, h3, h4, h5, h6) {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -145,7 +149,11 @@ h6 { font-size: var(--heading-font-size-xs); }
 .title-variant-decorative-divider-heading:is(h1, h2, h3, h4, h5, h6)::before,
 .title-variant-decorative-divider-heading:is(h1, h2, h3, h4, h5, h6)::after,
 .title-variant-decorative-divider-heading :is(h1, h2, h3, h4, h5, h6)::before,
-.title-variant-decorative-divider-heading :is(h1, h2, h3, h4, h5, h6)::after {
+.title-variant-decorative-divider-heading :is(h1, h2, h3, h4, h5, h6)::after,
+.decorative-divider-heading:is(h1, h2, h3, h4, h5, h6)::before,
+.decorative-divider-heading:is(h1, h2, h3, h4, h5, h6)::after,
+.decorative-divider-heading :is(h1, h2, h3, h4, h5, h6)::before,
+.decorative-divider-heading :is(h1, h2, h3, h4, h5, h6)::after {
   height: 1px;
   flex: 0 1 60px;
   background-color: #9bab9f;
@@ -154,14 +162,20 @@ h6 { font-size: var(--heading-font-size-xs); }
 
 @media (width <= 480px) {
   .title-variant-decorative-divider-heading:is(h1, h2, h3, h4, h5, h6),
-  .title-variant-decorative-divider-heading :is(h1, h2, h3, h4, h5, h6) {
+  .title-variant-decorative-divider-heading :is(h1, h2, h3, h4, h5, h6),
+  .decorative-divider-heading:is(h1, h2, h3, h4, h5, h6),
+  .decorative-divider-heading :is(h1, h2, h3, h4, h5, h6) {
     gap: 10px;
   }
 
   .title-variant-decorative-divider-heading:is(h1, h2, h3, h4, h5, h6)::before,
   .title-variant-decorative-divider-heading:is(h1, h2, h3, h4, h5, h6)::after,
   .title-variant-decorative-divider-heading :is(h1, h2, h3, h4, h5, h6)::before,
-  .title-variant-decorative-divider-heading :is(h1, h2, h3, h4, h5, h6)::after {
+  .title-variant-decorative-divider-heading :is(h1, h2, h3, h4, h5, h6)::after,
+  .decorative-divider-heading:is(h1, h2, h3, h4, h5, h6)::before,
+  .decorative-divider-heading:is(h1, h2, h3, h4, h5, h6)::after,
+  .decorative-divider-heading :is(h1, h2, h3, h4, h5, h6)::before,
+  .decorative-divider-heading :is(h1, h2, h3, h4, h5, h6)::after {
     flex-basis: 28px;
   }
 }
