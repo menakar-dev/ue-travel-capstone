@@ -139,7 +139,7 @@
                 "template": {
                   "columns": "2",
                   "rows": "1",
-                  "style": "default"
+                  "classes": ""
                 }
               }
             }

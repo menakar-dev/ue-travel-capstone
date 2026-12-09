@@ -10,7 +10,7 @@
             "template": {
               "columns": "2",
               "rows": "1",
-              "style": "default"
+              "classes": ""
             }
           }
         }
@@ -37,13 +37,13 @@
         },
         {
           "component": "select",
-          "name": "style",
+          "name": "classes",
           "label": "Style",
-          "value": "default",
+          "value": "",
           "options": [
             {
               "name": "Default",
-              "value": "default"
+              "value": ""
             },
             {
               "name": "Styled Column",
