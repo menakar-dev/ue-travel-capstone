@@ -130,6 +130,36 @@ h6 { font-size: var(--heading-font-size-xs); }
   text-align: center;
 }
 
+.title-variant-decorative-divider-heading {
+  text-align: center;
+}
+
+.title-variant-decorative-divider-heading :is(h1, h2, h3, h4, h5, h6) {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(12px, 2vw, 24px);
+}
+
+.title-variant-decorative-divider-heading :is(h1, h2, h3, h4, h5, h6)::before,
+.title-variant-decorative-divider-heading :is(h1, h2, h3, h4, h5, h6)::after {
+  height: 1px;
+  flex: 0 1 60px;
+  background-color: #9bab9f;
+  content: '';
+}
+
+@media (width <= 480px) {
+  .title-variant-decorative-divider-heading :is(h1, h2, h3, h4, h5, h6) {
+    gap: 10px;
+  }
+
+  .title-variant-decorative-divider-heading :is(h1, h2, h3, h4, h5, h6)::before,
+  .title-variant-decorative-divider-heading :is(h1, h2, h3, h4, h5, h6)::after {
+    flex-basis: 28px;
+  }
+}
+
 p,
 dl,
 ol,

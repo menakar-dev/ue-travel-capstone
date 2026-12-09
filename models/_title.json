@@ -57,18 +57,17 @@
           ]
         },
         {
-          "component": "select",
+          "component": "multiselect",
           "name": "titleStyle",
           "label": "Style",
-          "value": "default",
           "options": [
-            {
-              "name": "Default",
-              "value": "default"
-            },
             {
               "name": "Text Align Center",
               "value": "text-align-center"
+            },
+            {
+              "name": "Decorative Divider Heading",
+              "value": "decorative-divider-heading"
             }
           ]
         }
